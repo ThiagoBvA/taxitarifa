@@ -245,13 +245,13 @@
       "centroLon" : -48.36,
       "cidade" : "Palmas",
       "comum" : {
-        "bandeirada" : 4.1,
-        "horaParada" : 25,
-        "kmBandeira1" : 3.1,
-        "kmBandeira2" : 3.7,
+        "bandeirada" : 5.22,
+        "horaParada" : 46.2,
+        "kmBandeira1" : 4.03,
+        "kmBandeira2" : 4.81,
         "taxaVolume" : 0
       },
-      "fonte" : "Prefeitura de Palmas \/ ARP",
+      "fonte" : "Prefeitura de Palmas \/ ARP (Decreto 3.021, de 25\/11\/2026, DOM 25\/11\/2026)",
       "fusoID" : "America\/Araguaina",
       "mesesIntegraisB2" : [
         12
@@ -261,13 +261,14 @@
         "inicioHora" : 22
       },
       "observacoes" : [
-        "Tarifa sem reajuste desde fev\/2015; em mai\/2026 a Prefeitura instituiu comissão de revisão tarifária — pode haver reajuste em breve."
+        "Reajuste de nov\/2026 (Decreto 3.021\/2026), o primeiro desde 2015: bandeirada de R$ 4,10 para R$ 5,22; km B1 de R$ 3,10 para R$ 4,03; km B2 de R$ 3,70 para R$ 4,81; hora parada de R$ 25,00 para R$ 46,20.",
+        "Em dezembro a Bandeira 2 pode ser aplicada em todos os dias e horários, a critério do taxista (art. 1º, § 2º)."
       ],
       "periodosEspeciais" : [
 
       ],
       "uf" : "TO",
-      "versao" : "Decreto 962\/2015 — última atualização (confirmado pelo Decreto 2.906\/2026)"
+      "versao" : "Decreto 3.021\/2026 — vigente desde 25\/11\/2026"
     },
     {
       "b2DomingoIntegral" : true,
@@ -542,7 +543,8 @@
         "inicioHora" : 22
       },
       "observacoes" : [
-        "Horários da Bandeira 2 vêm de comunicados oficiais de anos anteriores (regra estrutural) — confirme no taxímetro."
+        "Horários da Bandeira 2 vêm de comunicados oficiais de anos anteriores (regra estrutural) — confirme no taxímetro.",
+        "Bandeira 2 em dezembro é praxe da SMTT (autorizada em 2025); a autorização de 2026 não foi localizada até 01\/12\/2026."
       ],
       "periodosEspeciais" : [
 
@@ -698,7 +700,7 @@
       "observacoes" : [
         "Reajuste de jul\/2026 (Decreto 12.245\/2026), o primeiro desde 2013: bandeirada de R$ 4,80 para R$ 6,00; km B1 de R$ 2,82 para R$ 4,30; km B2 de R$ 3,95 para R$ 6,00; hora parada de R$ 18,98 para R$ 25,00.",
         "Os taxistas tiveram 60 dias a partir de 17\/07\/2026 para aferir o taxímetro — até lá alguns carros ainda podiam cobrar a tabela antiga na Bandeira 2.",
-        "A Bandeira 2 de dezembro é autorizada por decreto anual (confirmada para dez\/2025).",
+        "A Bandeira 2 de dezembro é autorizada por decreto anual (confirmada para dez\/2025; o decreto de 2026 não foi localizado até 01\/12\/2026 — confirme no taxímetro).",
         "Bandeira 2 ao sair do perímetro urbano ou do município (Decreto 2.359\/1991, art. 32, II) — o app aproxima pela divisa do município."
       ],
       "periodosEspeciais" : [
@@ -778,12 +780,17 @@
         "inicioHora" : 21
       },
       "observacoes" : [
+        "A Tarifa II de dezembro é autorizada ano a ano (2026: das 6h de 01\/12 às 21h de 31\/12, táxis convencionais).",
         "Serviço especial = táxi executivo (km único de R$ 6,55 nas duas bandeiras).",
         "Taxa de R$ 3,85 por volume acima de 60×30 cm (táxi comum).",
         "A Tarifa II também vale em vias com subidas íngremes — o app não modela essa hipótese."
       ],
       "periodosEspeciais" : [
-
+        {
+          "fim" : "2027-01-01T00:00:00Z",
+          "inicio" : "2026-12-01T09:00:00Z",
+          "nome" : "Dezembro 2026 (Resolução SMTR 3.973\/2026)"
+        }
       ],
       "uf" : "RJ",
       "versao" : "SMTR — tabela vigente desde 02\/01\/2026 (Resolução 3.893\/2025)"
@@ -814,7 +821,7 @@
       "observacoes" : [
         "Volume: R$ 1,80 acima de 60 cm; carrinho de supermercado R$ 2,40 (inalterados no reajuste de ago\/2026).",
         "Reajuste de 08\/08\/2026 (8,6% numa corrida média de 5 km): bandeirada de R$ 5,15 para R$ 5,40; km B1 de R$ 4,11 para R$ 4,50; km B2 de R$ 4,92 para R$ 5,40; hora parada de R$ 35,48 para R$ 39,00.",
-        "A liberação da Bandeira 2 em dezembro é renovada ano a ano pela Prefeitura (confirmada para dez\/2025).",
+        "A liberação da Bandeira 2 em dezembro é renovada ano a ano pela Prefeitura (confirmada para dez\/2026, de 01\/12 a 31\/12).",
         "Retorno de 50% só para municípios NÃO conveniados (Portaria SUMOB 066\/2023, art. 82) — sem retorno para Contagem, Ibirité, Sabará, Ribeirão das Neves, Esmeraldas e Aeroporto de Confins."
       ],
       "periodosEspeciais" : [
@@ -1563,5 +1570,5 @@
       }
     ]
   },
-  "versao" : "embutido-2026-11-03"
+  "versao" : "embutido-2026-12-01"
 }
